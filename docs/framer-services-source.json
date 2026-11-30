@@ -1,0 +1,115 @@
+{
+  "project": "YwHZJmLXBnmjI4uNUh9Y",
+  "collection": "ydBQFtKGW",
+  "checked": "2026-11-29",
+  "filters": {
+    "oil-and-gas": "Oil&Gas",
+    "industrial": "Industrial",
+    "design": "Design"
+  },
+  "services": [
+    {
+      "id": "ryfWKo2Xg",
+      "title": "Shutdown & Specialized Field Services",
+      "type": "Oil&Gas",
+      "slug": "shutdown-specialized-field-services",
+      "description": "We provide specialized field services, including shutdown support and technical interventions, executed efficiently to minimize downtime.",
+      "image": {
+        "src": "data:framer/asset-reference,3Z8p0k6xcIrFFmrfWdq1ToOdAW4.jpeg?originalFilename=IMG_1611.jpeg&width=1536&height=2048",
+        "positionX": "48.3%",
+        "positionY": "30.1%"
+      }
+    },
+    {
+      "id": "sXsgXd5lt",
+      "title": "Equipment Installation & Setting",
+      "type": "Oil&Gas",
+      "slug": "equipment-installation-setting",
+      "description": "We manage the precise installation and alignment of critical equipment such as vessels, tanks, and exchangers for optimal operation.",
+      "image": {
+        "src": "data:framer/asset-reference,UMscqc0BQVRqCozHlrKDVxSaOLU.png?originalFilename=IMG_5915.png&width=4032&height=3024",
+        "positionX": "52%",
+        "positionY": "53.9%"
+      }
+    },
+    {
+      "id": "b0LvZCPOF",
+      "title": "Civil Works & Earthworks",
+      "type": "Industrial/Oil&Gas",
+      "slug": "civil-works-earthworks",
+      "description": "Our civil team handles excavation, trenching, and site preparation, ensuring a solid foundation for all construction activities.",
+      "image": {
+        "src": "data:framer/asset-reference,BkuuyPjxJfxnsrSiPhSYKLYAu0.jpeg?originalFilename=IMG_0244.jpeg&preferredSize=full&width=2268&height=4032",
+        "positionX": "35.9%",
+        "positionY": "32.3%"
+      }
+    },
+    {
+      "id": "EqmCgnOga",
+      "title": "Concrete Works & Foundations",
+      "type": "Industrial/Oil&Gas",
+      "slug": "concrete-works-foundations",
+      "description": "We execute reliable concrete works and foundations, including slabs, pads, and equipment bases, built to support long-term performance.                                                                                        ",
+      "image": {
+        "src": "data:framer/asset-reference,oJy0cBkZzkzcVNhpEuIoBW3Tss.jpg?originalFilename=PHOTO-2025-09-09-14-48-25.jpg&width=1200&height=1600",
+        "positionX": "50.8%",
+        "positionY": "58.4%"
+      }
+    },
+    {
+      "id": "RbtGLDxqi",
+      "title": "Process & Mechanical Engineering",
+      "type": "Design",
+      "slug": "project-planning",
+      "description": "We provide essential process and mechanical engineering support to ensure your systems are efficient, reliable, and aligned with project requirements from the start.",
+      "image": {
+        "src": "data:framer/asset-reference,s9eAWPrxVWsRQlxrrqPM6KD770.png?originalFilename=image+%285%29.png&preferredSize=full&width=1920&height=975",
+        "alt": "About - Construktion X Framer Template"
+      }
+    },
+    {
+      "id": "qNcaHZNkT",
+      "title": "P&ID & Engineering Documentation",
+      "type": "Design",
+      "slug": "project-management",
+      "description": "We develop clear and accurate engineering documentation, including P&IDs, to define processes, support construction, and ensure seamless project execution.",
+      "image": "data:framer/asset-reference,fgbWSDTaENmpxlRlBLQZL4aZNWg.png?originalFilename=image+%282%29.png&width=724&height=474"
+    },
+    {
+      "id": "FZFo8NbGT",
+      "title": "3D Modeling, Layout & BIM Coordination",
+      "type": "Design",
+      "slug": "general-contracting",
+      "description": "Our team creates detailed 3D models and plant layouts, improving visualization, coordination, and clash detection before construction begins.",
+      "image": "data:framer/asset-reference,Z9cnDIooTipYdCz1Bcpt6mVvAw.png?originalFilename=image.png&width=800&height=612"
+    },
+    {
+      "id": "GRbh3IsDx",
+      "title": "Piping & Structural Design",
+      "type": "Design",
+      "slug": "interior-design",
+      "description": "We design piping systems and structural elements with precision, ensuring safety, functionality, and full integration with the overall project.",
+      "image": "data:framer/asset-reference,czbKqAGvSVPWuMq56Ru101rw9BU.png?originalFilename=image+%281%29.png&width=1000&height=700"
+    },
+    {
+      "id": "Gc94W80Ua",
+      "title": "Pipe Fabrication & Installation",
+      "type": "Oil&Gas",
+      "slug": "exterior-design",
+      "description": "We deliver high-quality pipe fabrication and installation services, ensuring accuracy, durability, and compliance with project specifications.",
+      "image": {
+        "src": "data:framer/asset-reference,vubeSW0cnBIPqst2ssTGKodEn4.png?originalFilename=image+%286%29.png&width=1620&height=911",
+        "positionX": "51.7%",
+        "positionY": "50.9%"
+      }
+    },
+    {
+      "id": "Tdo0YErpX",
+      "title": "Structural Steel Fabrication & Erection",
+      "type": "Industrial/Oil&Gas",
+      "slug": "decoration",
+      "description": "From fabrication to on-site erection, we provide complete structural steel solutions including platforms, racks, and support systems.",
+      "image": "data:framer/asset-reference,VmLWrOWUOi8R1FriGH82YjuYxE.jpeg?originalFilename=IMG_9625.jpeg&width=1536&height=2048"
+    }
+  ]
+}

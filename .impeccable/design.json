@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T00:00:00Z",
+  "title": "Design System: PARPAL",
+  "extensions": {
+    "colorMeta": {
+      "yellow": { "role": "primary", "displayName": "Signal yellow" },
+      "blue": { "role": "secondary", "displayName": "Corporate blue" },
+      "night": { "role": "neutral", "displayName": "Night blue" },
+      "surface": { "role": "neutral", "displayName": "Raised blue surface" },
+      "text": { "role": "neutral", "displayName": "Near-white" },
+      "muted": { "role": "neutral", "displayName": "Muted blue-gray" },
+      "line": { "role": "neutral", "displayName": "Slate divider" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Page and home headlines; mobile overrides are documented in DESIGN.md." },
+      "headline": { "displayName": "Headline", "purpose": "Section headings." },
+      "title": { "displayName": "Title", "purpose": "Project and supporting content titles." },
+      "body": { "displayName": "Body", "purpose": "Supporting copy with a maximum measure of 66ch." },
+      "label": { "displayName": "Label", "purpose": "Compact text actions; primary buttons use weight 700." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "ease", "value": "cubic-bezier(.23,1,.32,1)", "purpose": "Heading entrance, button transform and disclosure arrow rotation." },
+      { "name": "button-duration", "value": "160ms", "purpose": "Button transform and background transitions." },
+      { "name": "disclosure-duration", "value": "180ms", "purpose": "Service arrow rotation." },
+      { "name": "heading-entrance", "value": "600ms", "purpose": "One-time home heading entrance from translateY(16px) and opacity .65." }
+    ],
+    "breakpoints": [
+      { "name": "compact-desktop", "value": "1100px" },
+      { "name": "stacked-navigation", "value": "900px" },
+      { "name": "mobile", "value": "600px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary email action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Square yellow anchor with a stroke arrow; static email action.",
+      "html": "<a class=\"ds-button\" href=\"mailto:info@parpalco.com\">Contact PARPAL<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" aria-hidden=\"true\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a>",
+      "css": ".ds-button{display:inline-flex;gap:24px;justify-content:space-between;align-items:center;min-height:54px;padding:15px 23px;background:var(--yellow,#ffb400);color:var(--night,#080f26);text-decoration:none;font:700 14px/1.65 Manrope,Arial,sans-serif;transition:transform 160ms var(--ease,cubic-bezier(.23,1,.32,1)),background-color 160ms ease}.ds-button svg{width:20px;height:20px;flex:none}.ds-button:focus-visible{outline:3px solid var(--yellow,#ffb400);outline-offset:6px}.ds-button:active{transform:scale(.97)}@media(hover:hover) and (pointer:fine){.ds-button:hover{background:#ffca45;transform:translateY(-2px)}}@media(prefers-reduced-motion:reduce){.ds-button{transition:none}}"
+    },
+    {
+      "name": "Text action",
+      "kind": "button",
+      "refersTo": "text-link",
+      "description": "Open text link with a divider and arrow.",
+      "html": "<a class=\"ds-link\" href=\"mailto:info@parpalco.com\">Discuss your project<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" aria-hidden=\"true\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></a>",
+      "css": ".ds-link{display:inline-flex;align-items:center;gap:16px;font:600 14px/1.65 Manrope,Arial,sans-serif;color:var(--text,#f3f5fa);text-decoration:none;border-bottom:1px solid var(--line,#34425f);padding-bottom:8px}.ds-link svg{width:20px;height:20px;flex:none}.ds-link:focus-visible{outline:3px solid var(--yellow,#ffb400);outline-offset:6px}@media(hover:hover) and (pointer:fine){.ds-link:hover{color:var(--yellow,#ffb400)}}"
+    },
+    {
+      "name": "Service disclosure",
+      "kind": "custom",
+      "refersTo": "service-open",
+      "description": "Native disclosure with tonal expansion and rotating arrow.",
+      "html": "<details class=\"ds-service\" open><summary>Engineering & construction<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" aria-hidden=\"true\"><path d=\"M4 12h15M13 5l7 7-7 7\"/></svg></summary><div class=\"ds-service-body\"><p>Execution built on precision and field expertise.</p></div></details>",
+      "css": ".ds-service{font-family:Manrope,Arial,sans-serif;color:var(--text,#f3f5fa);border-block:1px solid var(--line,#34425f)}.ds-service summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:25px;padding:28px 0;font-size:clamp(1.3rem,2.5vw,2rem);font-weight:600;line-height:1.65}.ds-service summary::-webkit-details-marker{display:none}.ds-service svg{width:20px;height:20px;flex:none;color:var(--yellow,#ffb400);transition:transform 180ms var(--ease,cubic-bezier(.23,1,.32,1))}.ds-service[open]{background:var(--surface,#101b3d);padding-inline:26px}.ds-service[open] svg{transform:rotate(90deg)}.ds-service-body{max-width:760px;padding:0 0 30px}.ds-service-body p{margin:0 0 20px;color:var(--muted,#bac7df);line-height:1.65}.ds-service summary:focus-visible{outline:3px solid var(--yellow,#ffb400);outline-offset:6px}@media(hover:hover) and (pointer:fine){.ds-service summary:hover{color:var(--yellow,#ffb400)}}@media(max-width:600px){.ds-service[open]{padding-inline:16px}}@media(prefers-reduced-motion:reduce){.ds-service svg{transition:none}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Established technological dark direction; no additional metaphor selected",
+    "overview": "Night-blue grounds, corporate-blue bands, yellow action accents, Manrope typography and field photography form the established direction. Open surfaces and generous spacing give technical content room to read.\n\nThe character is professional, direct and practical. English and Spanish share components and hierarchy. Photography supplies physical context, while restrained motion supports interaction. The user has ruled out 3D.",
+    "keyCharacteristics": ["Dark tonal surfaces with high-contrast text", "Large tightly spaced headings", "Square actions and open project layouts", "Field imagery and bilingual parity"],
+    "rules": [
+      { "name": "The Action Accent Rule", "body": "Yellow identifies action or emphasis; it is not a decorative background for ordinary content sections.", "section": "colors" },
+      { "name": "The Flat Surface Rule", "body": "Use tonal separation and dividers before introducing raised containers.", "section": "elevation" }
+    ],
+    "dos": ["Do reuse the established palette and self-hosted Manrope.", "Do preserve focus outlines, native disclosures and reduced-motion behavior.", "Do maintain bilingual hierarchy and navigation.", "Do use field photography with legible overlays and honest context."],
+    "donts": ["Don't introduce 3D visuals.", "Don't introduce decorative rounded cards or shadows without a new design decision.", "Don't portray email links as submission forms."]
+  }
+}

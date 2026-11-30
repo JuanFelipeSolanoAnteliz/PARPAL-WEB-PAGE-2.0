@@ -1,0 +1,168 @@
+{
+ "url": "http://127.0.0.1:5300/en/index.html",
+ "views": {
+  "desktop": {
+   "width": 1440,
+   "height": 900,
+   "navH": 0,
+   "scrollHeight": 5654,
+   "screens": 6.28,
+   "sections": [
+    {
+     "n": 1,
+     "tag": "section",
+     "id": "",
+     "cls": "hero",
+     "top": 97,
+     "h": 784,
+     "hScreens": 0.87,
+     "offGrid": 784,
+     "tiles": [
+      {
+       "file": "desktop-sec-01-a.jpg",
+       "scrollY": 97
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "tag": "div",
+     "id": "",
+     "cls": "capability-strip",
+     "top": 881,
+     "h": 82,
+     "hScreens": 0.09,
+     "offGrid": 82,
+     "tiles": [
+      {
+       "file": "desktop-sec-02-a.jpg",
+       "scrollY": 881
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "tag": "section",
+     "id": "company",
+     "cls": "section home-about",
+     "top": 964,
+     "h": 753,
+     "hScreens": 0.84,
+     "offGrid": 753,
+     "tiles": [
+      {
+       "file": "desktop-sec-03-a.jpg",
+       "scrollY": 964
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "tag": "section",
+     "id": "services",
+     "cls": "section wrap",
+     "top": 1717,
+     "h": 1071,
+     "hScreens": 1.19,
+     "offGrid": 171,
+     "tiles": [
+      {
+       "file": "desktop-sec-04-a.jpg",
+       "scrollY": 1717
+      },
+      {
+       "file": "desktop-sec-04-b.jpg",
+       "scrollY": 1888
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "tag": "section",
+     "id": "",
+     "cls": "section projects-section",
+     "top": 2788,
+     "h": 883,
+     "hScreens": 0.98,
+     "offGrid": 883,
+     "tiles": [
+      {
+       "file": "desktop-sec-05-a.jpg",
+       "scrollY": 2788
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "tag": "section",
+     "id": "team",
+     "cls": "section team-section",
+     "top": 3671,
+     "h": 833,
+     "hScreens": 0.93,
+     "offGrid": 833,
+     "tiles": [
+      {
+       "file": "desktop-sec-06-a.jpg",
+       "scrollY": 3671
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "tag": "section",
+     "id": "",
+     "cls": "talent",
+     "top": 4503,
+     "h": 540,
+     "hScreens": 0.6,
+     "offGrid": 540,
+     "tiles": [
+      {
+       "file": "desktop-sec-07-a.jpg",
+       "scrollY": 4503
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "tag": "section",
+     "id": "contact",
+     "cls": "section wrap contact",
+     "top": 5043,
+     "h": 391,
+     "hScreens": 0.43,
+     "offGrid": 391,
+     "tiles": [
+      {
+       "file": "desktop-sec-08-a.jpg",
+       "scrollY": 4754,
+       "cutTop": 289,
+       "height": 391
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "tag": "footer",
+     "id": "",
+     "cls": "footer",
+     "top": 5434,
+     "h": 220,
+     "hScreens": 0.24,
+     "offGrid": 220,
+     "tiles": [
+      {
+       "file": "desktop-sec-09-a.jpg",
+       "scrollY": 4754,
+       "cutTop": 680,
+       "height": 220
+      }
+     ]
+    }
+   ],
+   "consoleErrors": []
+  }
+ },
+ "at": "2026-11-29T23:28:17.118Z"
+}

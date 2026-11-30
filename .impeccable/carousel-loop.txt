@@ -1,0 +1,72 @@
+document.querySelectorAll('[data-service-carousel]').forEach(carousel => {
+  const track = carousel.querySelector('[data-carousel-track]');
+  const previous = carousel.querySelector('[data-carousel-prev]');
+  const next = carousel.querySelector('[data-carousel-next]');
+  const toggle = carousel.querySelector('[data-carousel-toggle]');
+  const status = carousel.querySelector('[data-carousel-status]');
+  const slides = [...track.children];
+  const count = slides.length;
+  const spanish = document.documentElement.lang === 'es';
+  let paused = reducedMotion.matches, hovering = false, focused = false, visible = false;
+  let interval, scrollTimer, step = 0, cycle = 0;
+  const clone = slide => {
+    const copy = slide.cloneNode(true);
+    copy.setAttribute('aria-hidden', 'true');
+    copy.inert = true;
+    copy.dataset.carouselClone = '';
+    return copy;
+  };
+  track.prepend(...slides.map(clone));
+  track.append(...slides.map(clone));
+  const index = () => cycle ? ((Math.round(track.scrollLeft / step) % count) + count) % count : 0;
+  const update = () => { status.textContent = `${index() + 1} / ${count}`; };
+  const normalize = () => {
+    if (!cycle) return;
+    if (track.scrollLeft < cycle - 1) track.scrollTo({left: track.scrollLeft + cycle, behavior: 'instant'});
+    else if (track.scrollLeft >= cycle * 2 - 1) track.scrollTo({left: track.scrollLeft - cycle, behavior: 'instant'});
+    update();
+  };
+  const move = (direction, keyboard = false) => {
+    normalize();
+    track.scrollTo({left: (Math.round(track.scrollLeft / step) + direction) * step, behavior: keyboard || reducedMotion.matches ? 'instant' : 'smooth'});
+  };
+  const schedule = () => {
+    clearInterval(interval);
+    if (!paused && !hovering && !focused && visible && !document.hidden && !reducedMotion.matches) interval = setInterval(() => move(1), 4000);
+  };
+  const syncToggle = () => {
+    toggle.textContent = paused ? (spanish ? 'Reanudar' : 'Play') : (spanish ? 'Pausar' : 'Pause');
+    toggle.setAttribute('aria-label', paused ? (spanish ? 'Reanudar reproducción automática' : 'Resume automatic playback') : (spanish ? 'Pausar reproducción automática' : 'Pause automatic playback'));
+    status.setAttribute('aria-live', paused || focused ? 'polite' : 'off');
+    schedule();
+  };
+  const measure = () => {
+    const current = step ? index() : 0;
+    step = slides[1].offsetLeft - slides[0].offsetLeft;
+    cycle = count * step;
+    track.scrollTo({left: cycle + current * step, behavior: 'instant'});
+    update();
+  };
+  carousel.querySelector('.carousel-controls').hidden = false;
+  toggle.addEventListener('click', () => { paused = !paused; syncToggle(); });
+  previous.addEventListener('click', () => { move(-1); schedule(); });
+  next.addEventListener('click', () => { move(1); schedule(); });
+  carousel.addEventListener('mouseenter', () => { hovering = true; schedule(); });
+  carousel.addEventListener('mouseleave', () => { hovering = false; schedule(); });
+  carousel.addEventListener('focusin', () => { focused = true; syncToggle(); });
+  carousel.addEventListener('focusout', event => { if (!carousel.contains(event.relatedTarget)) { focused = false; syncToggle(); } });
+  track.addEventListener('pointerdown', () => { paused = true; syncToggle(); });
+  track.addEventListener('keydown', event => {
+    if (!['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return;
+    event.preventDefault();
+    if (event.key === 'Home' || event.key === 'End') track.scrollTo({left: cycle + (event.key === 'Home' ? 0 : count - 1) * step, behavior: 'instant'});
+    else move(event.key === 'ArrowRight' ? 1 : -1, true);
+  });
+  track.addEventListener('scroll', () => { clearTimeout(scrollTimer); scrollTimer = setTimeout(normalize, 150); }, {passive:true});
+  document.addEventListener('visibilitychange', schedule);
+  reducedMotion.addEventListener('change', () => { paused = reducedMotion.matches; syncToggle(); });
+  new IntersectionObserver(entries => { visible = entries[0].isIntersecting; schedule(); }, {threshold: .15}).observe(carousel);
+  new ResizeObserver(measure).observe(track);
+  measure();
+  syncToggle();
+});

@@ -1,0 +1,14 @@
+import {readFile,writeFile} from 'node:fs/promises';
+let build=await readFile('scripts/build.mjs','utf8');
+const at=build.indexOf(' const areaServices=');
+build=build.slice(0,at)+` const allServices=()=>\`<section class="section wrap services-catalog" id="all-services" aria-labelledby="all-services-title"><div class="section-head"><h2 id="all-services-title">\${lang==='es'?'Nuestros 10 servicios':'Our 10 services'}</h2><p>\${lang==='es'?'Conoce cada servicio y las áreas a las que pertenece.':'See each service and the areas it belongs to.'}</p></div><div class="all-services-grid">\${serviceCatalog.map(s=>\`<article class="all-service"><div class="all-service-photo"><img src="\${asset}images/\${s.image}" alt="\${esc(s[lang].title)}" style="object-position:\${s.position}" width="1024" height="680" loading="lazy" decoding="async"></div><div><h3>\${s[lang].title}</h3><p>\${s[lang].description}</p><ul class="service-area-links" aria-label="\${lang==='es'?'Áreas del servicio':'Service areas'}">\${s.areas.map(area=>\`<li><a href="\${area}.html">\${t.serviceAreas[areaRoutes.indexOf(area)].name}\${arrow}</a></li>\`).join('')}</ul></div></article>\`).join('')}</div></section>\`;
+`+build.slice(at);
+const lines=build.split('\n');const i=lines.findIndex(l=>l.includes("if(page==='services') body="));
+lines[i]=lines[i].replace('${contact}`;', '${allServices()}${contact}`;');
+build=lines.join('\n').replace('aria-live="polite" aria-atomic="true"','aria-live="off" aria-atomic="true"');
+build=build.replace('<button class="carousel-button carousel-prev"', '<button class="carousel-button carousel-toggle" type="button" data-carousel-toggle aria-label="${lang===\'es\'?\'Pausar reproducción automática\':\'Pause automatic playback\'}">${lang===\'es\'?\'Pausar\':\'Pause\'}</button><button class="carousel-button carousel-prev"');
+await writeFile('scripts/build.mjs',build);
+let js=await readFile('public/assets/js/main.js','utf8');
+const from=js.indexOf("document.querySelectorAll('[data-service-carousel]')");const end=js.indexOf("document.querySelectorAll('.service-item",from);
+const replacement=await readFile('.impeccable/carousel-loop.txt','utf8');
+await writeFile('public/assets/js/main.js',js.slice(0,from)+replacement+'\n\n'+js.slice(end));

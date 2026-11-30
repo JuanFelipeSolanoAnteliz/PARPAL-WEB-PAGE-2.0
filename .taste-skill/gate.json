@@ -1,0 +1,1340 @@
+{
+ "start": "2026-11-29T18:35:15.426Z",
+ "round": 1,
+ "idle": 0,
+ "errors": 0,
+ "status": "fail",
+ "history": [
+  {
+   "at": "2026-11-29T18:41:03.939Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 35,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": null,
+  "url": "http://127.0.0.1:4173/en/services.html",
+  "root": null,
+  "kind": "service",
+  "category": "Engineering and construction",
+  "primary": "Email PARPAL",
+  "rounds": 3,
+  "start": "2026-11-29T18:35:15.426Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "roundKey": "a307e27d6bd837b2:da39a3ee",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "a307e27d6bd837b2",
+ "page": "http://127.0.0.1:4173/en/services.html",
+ "found": {
+  "fails": [
+   {
+    "check": "hero-fill",
+    "where": "section#services \"Energy infrastructure\"",
+    "msg": "the next section shows on the first screen: it starts at 455px on a 900px screen (the hero ends at 422px)",
+    "fix": "let the hero fill the first screen alone (min-height: 100svh, less above it): nothing of the next section on load",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-fill"
+    ],
+    "wheres": [
+     "section#services \"Energy infrastructure\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "main#main > section.wrap.page-hero \"Ready for the critical work.\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "main#main > section.wrap.page-hero \"Ready for the critical work.\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "main#main > section.section.projects-section \"A clear path to execution.\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "main#main > section.section.projects-section \"A clear path to execution.\""
+    ]
+   },
+   {
+    "check": "text-only",
+    "where": "section#contact \"Let’s talk about your next project.\"",
+    "msg": "the closing section is only text: no picture, icon, mock or effect in it",
+    "fix": "give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-only"
+    ],
+    "wheres": [
+     "section#contact \"Let’s talk about your next project.\""
+    ]
+   },
+   {
+    "check": "cta",
+    "where": "main#main > section.wrap.page-hero",
+    "msg": "the hero has no button (the nav's does not count)",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "cta"
+    ],
+    "wheres": [
+     "main#main > section.wrap.page-hero"
+    ]
+   },
+   {
+    "check": "copy-headline",
+    "where": "main#main > section.wrap.page-hero > h1 \"Ready for the critical work.\"",
+    "msg": "\"Ready for the critical work.\" does not name what is sold (engineering and construction, engineering, construction, from flags); only the line under it does",
+    "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headline"
+    ],
+    "wheres": [
+     "main#main > section.wrap.page-hero > h1 \"Ready for the critical work.\""
+    ]
+   },
+   {
+    "check": "copy-headings",
+    "where": "main#main > section.section.projects-section > div.wrap > h2 \"A clear path to execution.\"",
+    "msg": "\"A clear path to execution.\" names no product, part, place or section (4 headings like it; at most one brand line per page) (and 3 more like it: \"Define\", \"Prepare\", \"Execute\")",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headings"
+    ],
+    "wheres": [
+     "main#main > section.section.projects-section > div.wrap > h2 \"A clear path to execution.\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "section#contact > div.contact-actions:nth-of-type(2) > a.button:nth-of-type(1) \"Email PARPAL\"",
+    "msg": "Tab stop 15, a \"Email PARPAL\": the focus lands on something you cannot see",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "section#contact > div.contact-actions:nth-of-type(2) > a.button:nth-of-type(1) \"Email PARPAL\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "section#contact > div.contact-actions:nth-of-type(2) > a:nth-of-type(2) \"info@parpalco.com\"",
+    "msg": "Tab stop 16, a \"info@parpalco.com\": the focus lands on something you cannot see",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "section#contact > div.contact-actions:nth-of-type(2) > a:nth-of-type(2) \"info@parpalco.com\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "footer.footer > div.wrap > div.footer-top:nth-of-type(1) > a.brand \"PARPAL — Home\"",
+    "msg": "Tab stop 17, a \"PARPAL — Home\": the focus lands on something you cannot see",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "footer.footer > div.wrap > div.footer-top:nth-of-type(1) > a.brand \"PARPAL — Home\""
+    ]
+   },
+   {
+    "check": "moment-none",
+    "where": "(the page)",
+    "msg": "a service page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+    "fix": "deal one (moments.mjs pick --page service --photo) and mount it in its own section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "moment-none"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "hero-screen",
+    "where": "main#main > section.wrap.page-hero \"Ready for thecritical work.Oil & Gas, In\"",
+    "msg": "the hero ends at 422px on a 900px screen, 478px above the fold: it ends at the fold, 1px either way (SR-1)",
+    "fix": "make the hero exactly one screen (height: 100svh, its content fitted inside), never taller or shorter",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-screen"
+    ],
+    "wheres": [
+     "main#main > section.wrap.page-hero \"Ready for thecritical work.Oil & Gas, In\""
+    ]
+   },
+   {
+    "check": "hero-screen",
+    "where": "section#services \"Oil & GasEnergy infrastructure, from eng\"",
+    "msg": "478px of the next section shows on the first screen (from 422px on a 900px screen): nothing below the hero shows at load (SR-1)",
+    "fix": "end the hero at the fold so nothing of the next section shows at load (hero height: 100svh)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-screen"
+    ],
+    "wheres": [
+     "section#services \"Oil & GasEnergy infrastructure, from eng\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "footer.footer \"PARPALENGINEERS & CONSTRUCTORSCompanySer\"",
+    "msg": "the section is 220px tall (0.2 screens), 680px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "footer.footer \"PARPALENGINEERS & CONSTRUCTORSCompanySer\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#contact \"Let’s talk aboutyour next project.Tell u\"",
+    "msg": "the section is 391px tall (0.4 screens), 509px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height",
+     "screen-short",
+     "screen-height"
+    ],
+    "wheres": [
+     "section#contact \"Let’s talk aboutyour next project.Tell u\"",
+     "#contact section.section.wrap \"Let’s talk aboutyour next projec\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "main#main > section.section.projects-section \"A clear path to execution.DefineReview p\"",
+    "msg": "the section is 458px tall (0.5 screens), 442px short of one screen (900px): every section after the hero is one screen or two, 2px either way (and 1 more like it: \"Oil & GasEnergy infrastr\") (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "main#main > section.section.projects-section \"A clear path to execution.DefineReview p\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#services \"Oil & GasEnergy infrastructure, from eng\"",
+    "msg": "the section starts at 422px, 422px below the screen grid (0 x 900px): sections start on whole screens (SR-2)",
+    "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height",
+     "screen-height"
+    ],
+    "wheres": [
+     "section#services \"Oil & GasEnergy infrastructure, from eng\"",
+     "#services section.wrap.service-areas \"Oil & GasEnergy infrastructure, \""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "section#contact > div:nth-of-type(1) > h2 \"Let’s talk aboutyour next project.\"",
+    "msg": "the screen at scroll 1454px (the top of section 3) shows 391px of section 4 and the heading of section 4 whole and the content of 2 sections, over 24px each beside section 3: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section",
+     "neighbour"
+    ],
+    "wheres": [
+     "section#contact > div:nth-of-type(1) > h2 \"Let’s talk aboutyour next project.\"",
+     "#contact section.section.wrap \"Let’s talk aboutyour next projec\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "main#main > section.section.projects-section > div.wrap > h2 \"A clear path to execution.\"",
+    "msg": "the screen at scroll 900px (stride 1) shows 346px of section 3 and the heading of section 3 whole and the content of 2 sections, over 24px each beside section 2: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "main#main > section.section.projects-section > div.wrap > h2 \"A clear path to execution.\"",
+     "main#main > section.wrap.page-hero > h1 \"Ready for thecritical work.\""
+    ]
+   },
+   {
+    "check": "one-heading",
+    "where": "main#main > section.section.projects-section > div.wrap > h2 \"A clear path to execution.\"",
+    "msg": "headings of two sections show whole on one screen at 14 of 33 scroll positions (42.4%; at scroll 750, 800, 850, 900px), here with \"Industrial\": at most 3% on a desktop (SR-5)",
+    "fix": "make the sections one screen tall so their headings sit a screen apart and two never share one",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-heading"
+    ],
+    "wheres": [
+     "main#main > section.section.projects-section > div.wrap > h2 \"A clear path to execution.\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "a.skip \"Skip to content\"",
+    "msg": "a <a> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "a.skip \"Skip to content\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "header.header \"MenuCompanyServicesProjectsTeamCareersCo\"",
+    "msg": "a <header> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "header.header \"MenuCompanyServicesProjectsTeamCareersCo\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "footer.footer \"PARPALENGINEERS & CONSTRUCTORSCompanySer\"",
+    "msg": "a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (and 3 more like it: \"Ready for thecritical wo\", \"Oil & GasEnergy infrastr\", \"Let’s talk aboutyour nex\") (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "footer.footer \"PARPALENGINEERS & CONSTRUCTORSCompanySer\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "section.wrap.page-hero p \"Oil & Gas, Industrial and Design\"",
+    "msg": "starts at x 812.3; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "section.wrap.page-hero p \"Oil & Gas, Industrial and Design\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "section.section.projects-section h3 \"Execute\"",
+    "msg": "starts at x 960; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "section.section.projects-section h3 \"Execute\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "section.section.projects-section p \"Carry out the work with a focus \"",
+    "msg": "starts at x 960; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "section.section.projects-section p \"Carry out the work with a focus \""
+    ]
+   },
+   {
+    "check": "screen-short",
+    "where": "section.wrap.page-hero section.wrap.page-hero \"Ready for thecritical work.Oil &\"",
+    "msg": "325px tall; one screen under the nav is 900px",
+    "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-short"
+    ],
+    "wheres": [
+     "section.wrap.page-hero section.wrap.page-hero \"Ready for thecritical work.Oil &\""
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "section.wrap.page-hero section.wrap.page-hero \"Ready for thecritical work.Oil &\"",
+    "msg": "framed, 245px of #services section.wrap.service-areas \"Oil & GasEnergy infrastructure, \" shows",
+    "fix": "keep the next section's heading and picture out of this screen",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour"
+    ],
+    "wheres": [
+     "section.wrap.page-hero section.wrap.page-hero \"Ready for thecritical work.Oil &\""
+    ]
+   },
+   {
+    "check": "screen-short",
+    "where": "section.section.projects-section section.section.projects-section \"A clear path to execution.Define\"",
+    "msg": "458px tall; one screen under the nav is 900px",
+    "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-short"
+    ],
+    "wheres": [
+     "section.section.projects-section section.section.projects-section \"A clear path to execution.Define\""
+    ]
+   },
+   {
+    "check": "screen-height",
+    "where": "section.section.projects-section section.section.projects-section \"A clear path to execution.Define\"",
+    "msg": "458px, 0.51 screens; a section is exactly one or two (--h)",
+    "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-height"
+    ],
+    "wheres": [
+     "section.section.projects-section section.section.projects-section \"A clear path to execution.Define\""
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "section.section.projects-section section.section.projects-section \"A clear path to execution.Define\"",
+    "msg": "framed, 13px of #services section.wrap.service-areas \"Oil & GasEnergy infrastructure, \" shows",
+    "fix": "keep the next section's heading and picture out of this screen",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour"
+    ],
+    "wheres": [
+     "section.section.projects-section section.section.projects-section \"A clear path to execution.Define\""
+    ]
+   },
+   {
+    "check": "sparse",
+    "where": "#contact section.section.wrap \"Let’s talk aboutyour next projec\"",
+    "msg": "its content fills 45% of its screen; merge it or give it its visual (0.55 is the aim)",
+    "fix": "fill the section or make it a screen shorter",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "sparse"
+    ],
+    "wheres": [
+     "#contact section.section.wrap \"Let’s talk aboutyour next projec\""
+    ]
+   },
+   {
+    "check": "hero-fold",
+    "where": "section.wrap.page-hero section.wrap.page-hero \"Ready for thecritical work.Oil &\"",
+    "msg": "starts at y 97, not under the nav",
+    "fix": "the hero fills the first screen alone, its button inside it",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "hero-fold"
+    ],
+    "wheres": [
+     "section.wrap.page-hero section.wrap.page-hero \"Ready for thecritical work.Oil &\""
+    ]
+   },
+   {
+    "check": "hero-fold",
+    "where": "#services section.wrap.service-areas \"Oil & GasEnergy infrastructure, \"",
+    "msg": "shows on the first screen from y 455",
+    "fix": "the hero fills the first screen alone, its button inside it",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "hero-fold"
+    ],
+    "wheres": [
+     "#services section.wrap.service-areas \"Oil & GasEnergy infrastructure, \""
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "#services section.wrap.service-areas \"Oil & GasEnergy infrastructure, \"",
+    "msg": "framed, 73px of section.section.projects-section section.section.projects-section \"A clear path to execution.Define\" shows",
+    "fix": "keep the next section's heading and picture out of this screen",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour"
+    ],
+    "wheres": [
+     "#services section.wrap.service-areas \"Oil & GasEnergy infrastructure, \""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "nav",
+    "where": "nav#navigation > div.language > a:nth-of-type(2) \"ES\"",
+    "msg": "the nav is lopsided: its last item ends 5px inside the content's edge (1360px), while its first starts on the other edge",
+    "fix": "start the nav's first item and end its last on the content's two edges",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-actions",
+    "where": "(the page)",
+    "msg": "the main action \"Email PARPAL\" does not read word for word the same in the nav or hero",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#main > section.wrap.page-hero / section#services",
+    "msg": "94px between these sections, -49% against the median 184px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "nav#navigation > a:nth-of-type(6) \"Contact\"",
+    "msg": "\"Contact\" opens a section headed \"Let’s talk about your next project.\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "stranded-action",
+    "where": "section#contact > div.contact-actions > a.button \"Email PARPAL\"",
+    "msg": "stands 649px across from the nearest text of its block (\"Let’s talk about your next pro\")",
+    "fix": "put the button under or beside the text it belongs to",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "one-screen",
+    "where": "main#main > section.section.projects-section \"A clear path to execution.\"",
+    "msg": "1 section is shorter than the screen, so the next one's heading or picture shows with it: \"A clear path to execution.\" is 458px of the 900px under the nav, and \"Let’s talk about your next pro\" shows below it",
+    "fix": "give each section the screen (min-height: 100svh less the nav, its content centred), or join two short ones into one",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "share-meta",
+    "where": "head",
+    "msg": "the head lacks og:title, og:description, og:image, twitter:card, an icon: a shared link shows no picture or title of its own",
+    "fix": "copy the head block of starter.html: og tags, twitter:card, the icon and theme-color (references/system.md, Head)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "section#contact \"Let’s talk aboutyour next project.Tell u\"",
+    "msg": "the content fills 46.1% of the section's height (180 of 391px): 55% or more (40% WARN) (SR-3)",
+    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "main#main > section.section.projects-section \"A clear path to execution.DefineReview p\"",
+    "msg": "the content fills 54% of the section's height (247 of 458px): 55% or more (40% WARN) (SR-3)",
+    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "section#contact > div.contact-actions > a:nth-of-type(2) \"info@parpalco.com\"",
+    "msg": "a 181x26px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "div.wrap > div.footer-top > nav.footer-links > a:nth-of-type(1) \"Company\"",
+    "msg": "a 57x41px tap target (and 5 more like it on this screen): under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#services \"Energy infrastructure\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 85,
+   "layout": 13
+  }
+ },
+ "open": [
+  {
+   "check": "hero-fill",
+   "where": "section#services \"Energy infrastructure\"",
+   "msg": "the next section shows on the first screen: it starts at 455px on a 900px screen (the hero ends at 422px)",
+   "fix": "let the hero fill the first screen alone (min-height: 100svh, less above it): nothing of the next section on load",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-fill"
+   ],
+   "wheres": [
+    "section#services \"Energy infrastructure\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "main#main > section.wrap.page-hero \"Ready for the critical work.\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "main#main > section.wrap.page-hero \"Ready for the critical work.\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "main#main > section.section.projects-section \"A clear path to execution.\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "main#main > section.section.projects-section \"A clear path to execution.\""
+   ]
+  },
+  {
+   "check": "text-only",
+   "where": "section#contact \"Let’s talk about your next project.\"",
+   "msg": "the closing section is only text: no picture, icon, mock or effect in it",
+   "fix": "give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-only"
+   ],
+   "wheres": [
+    "section#contact \"Let’s talk about your next project.\""
+   ]
+  },
+  {
+   "check": "cta",
+   "where": "main#main > section.wrap.page-hero",
+   "msg": "the hero has no button (the nav's does not count)",
+   "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "cta"
+   ],
+   "wheres": [
+    "main#main > section.wrap.page-hero"
+   ]
+  },
+  {
+   "check": "copy-headline",
+   "where": "main#main > section.wrap.page-hero > h1 \"Ready for the critical work.\"",
+   "msg": "\"Ready for the critical work.\" does not name what is sold (engineering and construction, engineering, construction, from flags); only the line under it does",
+   "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headline"
+   ],
+   "wheres": [
+    "main#main > section.wrap.page-hero > h1 \"Ready for the critical work.\""
+   ]
+  },
+  {
+   "check": "copy-headings",
+   "where": "main#main > section.section.projects-section > div.wrap > h2 \"A clear path to execution.\"",
+   "msg": "\"A clear path to execution.\" names no product, part, place or section (4 headings like it; at most one brand line per page) (and 3 more like it: \"Define\", \"Prepare\", \"Execute\")",
+   "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headings"
+   ],
+   "wheres": [
+    "main#main > section.section.projects-section > div.wrap > h2 \"A clear path to execution.\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "section#contact > div.contact-actions:nth-of-type(2) > a.button:nth-of-type(1) \"Email PARPAL\"",
+   "msg": "Tab stop 15, a \"Email PARPAL\": the focus lands on something you cannot see",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "section#contact > div.contact-actions:nth-of-type(2) > a.button:nth-of-type(1) \"Email PARPAL\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "section#contact > div.contact-actions:nth-of-type(2) > a:nth-of-type(2) \"info@parpalco.com\"",
+   "msg": "Tab stop 16, a \"info@parpalco.com\": the focus lands on something you cannot see",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "section#contact > div.contact-actions:nth-of-type(2) > a:nth-of-type(2) \"info@parpalco.com\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "footer.footer > div.wrap > div.footer-top:nth-of-type(1) > a.brand \"PARPAL — Home\"",
+   "msg": "Tab stop 17, a \"PARPAL — Home\": the focus lands on something you cannot see",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "footer.footer > div.wrap > div.footer-top:nth-of-type(1) > a.brand \"PARPAL — Home\""
+   ]
+  },
+  {
+   "check": "moment-none",
+   "where": "(the page)",
+   "msg": "a service page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+   "fix": "deal one (moments.mjs pick --page service --photo) and mount it in its own section",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "moment-none"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "hero-screen",
+   "where": "main#main > section.wrap.page-hero \"Ready for thecritical work.Oil & Gas, In\"",
+   "msg": "the hero ends at 422px on a 900px screen, 478px above the fold: it ends at the fold, 1px either way (SR-1)",
+   "fix": "make the hero exactly one screen (height: 100svh, its content fitted inside), never taller or shorter",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-screen"
+   ],
+   "wheres": [
+    "main#main > section.wrap.page-hero \"Ready for thecritical work.Oil & Gas, In\""
+   ]
+  },
+  {
+   "check": "hero-screen",
+   "where": "section#services \"Oil & GasEnergy infrastructure, from eng\"",
+   "msg": "478px of the next section shows on the first screen (from 422px on a 900px screen): nothing below the hero shows at load (SR-1)",
+   "fix": "end the hero at the fold so nothing of the next section shows at load (hero height: 100svh)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-screen"
+   ],
+   "wheres": [
+    "section#services \"Oil & GasEnergy infrastructure, from eng\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "footer.footer \"PARPALENGINEERS & CONSTRUCTORSCompanySer\"",
+   "msg": "the section is 220px tall (0.2 screens), 680px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "footer.footer \"PARPALENGINEERS & CONSTRUCTORSCompanySer\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#contact \"Let’s talk aboutyour next project.Tell u\"",
+   "msg": "the section is 391px tall (0.4 screens), 509px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height",
+    "screen-short",
+    "screen-height"
+   ],
+   "wheres": [
+    "section#contact \"Let’s talk aboutyour next project.Tell u\"",
+    "#contact section.section.wrap \"Let’s talk aboutyour next projec\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "main#main > section.section.projects-section \"A clear path to execution.DefineReview p\"",
+   "msg": "the section is 458px tall (0.5 screens), 442px short of one screen (900px): every section after the hero is one screen or two, 2px either way (and 1 more like it: \"Oil & GasEnergy infrastr\") (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "main#main > section.section.projects-section \"A clear path to execution.DefineReview p\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#services \"Oil & GasEnergy infrastructure, from eng\"",
+   "msg": "the section starts at 422px, 422px below the screen grid (0 x 900px): sections start on whole screens (SR-2)",
+   "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height",
+    "screen-height"
+   ],
+   "wheres": [
+    "section#services \"Oil & GasEnergy infrastructure, from eng\"",
+    "#services section.wrap.service-areas \"Oil & GasEnergy infrastructure, \""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "section#contact > div:nth-of-type(1) > h2 \"Let’s talk aboutyour next project.\"",
+   "msg": "the screen at scroll 1454px (the top of section 3) shows 391px of section 4 and the heading of section 4 whole and the content of 2 sections, over 24px each beside section 3: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section",
+    "neighbour"
+   ],
+   "wheres": [
+    "section#contact > div:nth-of-type(1) > h2 \"Let’s talk aboutyour next project.\"",
+    "#contact section.section.wrap \"Let’s talk aboutyour next projec\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "main#main > section.section.projects-section > div.wrap > h2 \"A clear path to execution.\"",
+   "msg": "the screen at scroll 900px (stride 1) shows 346px of section 3 and the heading of section 3 whole and the content of 2 sections, over 24px each beside section 2: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "main#main > section.section.projects-section > div.wrap > h2 \"A clear path to execution.\"",
+    "main#main > section.wrap.page-hero > h1 \"Ready for thecritical work.\""
+   ]
+  },
+  {
+   "check": "one-heading",
+   "where": "main#main > section.section.projects-section > div.wrap > h2 \"A clear path to execution.\"",
+   "msg": "headings of two sections show whole on one screen at 14 of 33 scroll positions (42.4%; at scroll 750, 800, 850, 900px), here with \"Industrial\": at most 3% on a desktop (SR-5)",
+   "fix": "make the sections one screen tall so their headings sit a screen apart and two never share one",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-heading"
+   ],
+   "wheres": [
+    "main#main > section.section.projects-section > div.wrap > h2 \"A clear path to execution.\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "a.skip \"Skip to content\"",
+   "msg": "a <a> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "a.skip \"Skip to content\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "header.header \"MenuCompanyServicesProjectsTeamCareersCo\"",
+   "msg": "a <header> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "header.header \"MenuCompanyServicesProjectsTeamCareersCo\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "footer.footer \"PARPALENGINEERS & CONSTRUCTORSCompanySer\"",
+   "msg": "a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (and 3 more like it: \"Ready for thecritical wo\", \"Oil & GasEnergy infrastr\", \"Let’s talk aboutyour nex\") (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "footer.footer \"PARPALENGINEERS & CONSTRUCTORSCompanySer\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "section.wrap.page-hero p \"Oil & Gas, Industrial and Design\"",
+   "msg": "starts at x 812.3; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "section.wrap.page-hero p \"Oil & Gas, Industrial and Design\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "section.section.projects-section h3 \"Execute\"",
+   "msg": "starts at x 960; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "section.section.projects-section h3 \"Execute\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "section.section.projects-section p \"Carry out the work with a focus \"",
+   "msg": "starts at x 960; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "section.section.projects-section p \"Carry out the work with a focus \""
+   ]
+  },
+  {
+   "check": "screen-short",
+   "where": "section.wrap.page-hero section.wrap.page-hero \"Ready for thecritical work.Oil &\"",
+   "msg": "325px tall; one screen under the nav is 900px",
+   "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-short"
+   ],
+   "wheres": [
+    "section.wrap.page-hero section.wrap.page-hero \"Ready for thecritical work.Oil &\""
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "section.wrap.page-hero section.wrap.page-hero \"Ready for thecritical work.Oil &\"",
+   "msg": "framed, 245px of #services section.wrap.service-areas \"Oil & GasEnergy infrastructure, \" shows",
+   "fix": "keep the next section's heading and picture out of this screen",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour"
+   ],
+   "wheres": [
+    "section.wrap.page-hero section.wrap.page-hero \"Ready for thecritical work.Oil &\""
+   ]
+  },
+  {
+   "check": "screen-short",
+   "where": "section.section.projects-section section.section.projects-section \"A clear path to execution.Define\"",
+   "msg": "458px tall; one screen under the nav is 900px",
+   "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-short"
+   ],
+   "wheres": [
+    "section.section.projects-section section.section.projects-section \"A clear path to execution.Define\""
+   ]
+  },
+  {
+   "check": "screen-height",
+   "where": "section.section.projects-section section.section.projects-section \"A clear path to execution.Define\"",
+   "msg": "458px, 0.51 screens; a section is exactly one or two (--h)",
+   "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-height"
+   ],
+   "wheres": [
+    "section.section.projects-section section.section.projects-section \"A clear path to execution.Define\""
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "section.section.projects-section section.section.projects-section \"A clear path to execution.Define\"",
+   "msg": "framed, 13px of #services section.wrap.service-areas \"Oil & GasEnergy infrastructure, \" shows",
+   "fix": "keep the next section's heading and picture out of this screen",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour"
+   ],
+   "wheres": [
+    "section.section.projects-section section.section.projects-section \"A clear path to execution.Define\""
+   ]
+  },
+  {
+   "check": "sparse",
+   "where": "#contact section.section.wrap \"Let’s talk aboutyour next projec\"",
+   "msg": "its content fills 45% of its screen; merge it or give it its visual (0.55 is the aim)",
+   "fix": "fill the section or make it a screen shorter",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "sparse"
+   ],
+   "wheres": [
+    "#contact section.section.wrap \"Let’s talk aboutyour next projec\""
+   ]
+  },
+  {
+   "check": "hero-fold",
+   "where": "section.wrap.page-hero section.wrap.page-hero \"Ready for thecritical work.Oil &\"",
+   "msg": "starts at y 97, not under the nav",
+   "fix": "the hero fills the first screen alone, its button inside it",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "hero-fold"
+   ],
+   "wheres": [
+    "section.wrap.page-hero section.wrap.page-hero \"Ready for thecritical work.Oil &\""
+   ]
+  },
+  {
+   "check": "hero-fold",
+   "where": "#services section.wrap.service-areas \"Oil & GasEnergy infrastructure, \"",
+   "msg": "shows on the first screen from y 455",
+   "fix": "the hero fills the first screen alone, its button inside it",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "hero-fold"
+   ],
+   "wheres": [
+    "#services section.wrap.service-areas \"Oil & GasEnergy infrastructure, \""
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "#services section.wrap.service-areas \"Oil & GasEnergy infrastructure, \"",
+   "msg": "framed, 73px of section.section.projects-section section.section.projects-section \"A clear path to execution.Define\" shows",
+   "fix": "keep the next section's heading and picture out of this screen",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour"
+   ],
+   "wheres": [
+    "#services section.wrap.service-areas \"Oil & GasEnergy infrastructure, \""
+   ]
+  }
+ ],
+ "waived": [],
+ "warnCount": 12,
+ "at": "2026-11-29T18:41:03.939Z"
+}
