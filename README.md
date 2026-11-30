@@ -1,3 +1,23 @@
+# Propuesta visual de PARPAL
+
+Rama: codex/propuesta-visual. Versión base: master en ad6655e.
+
+Previsualizar con Node.js (sin instalar dependencias):
+
+    node scripts/build.mjs
+    node scripts/check.mjs
+    node scripts/serve.mjs 4185
+
+Abrir /es/index.html o /en/index.html. Consulta docs/propuesta.md para conocer el diseño y sus diferencias. La publicación se decide por separado.
+
+Captura de escritorio:
+
+![Propuesta visual](docs/qa/desktop.png)
+
+Captura móvil: [ver imagen](docs/qa/mobile.png).
+
+---
+
 # PARPAL — static frontend
 
 Landing, Services, Projects and Careers in English and Spanish. HTML, CSS and vanilla JavaScript. No frontend framework, runtime dependency, authentication, API or application backend.
