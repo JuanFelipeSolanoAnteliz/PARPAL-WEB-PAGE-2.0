@@ -1,0 +1,31 @@
+/* Hero 2 — a field-led editorial masthead. Everything below the hero stays on master's system. */
+.hero--field{background:#080f26;display:block;min-height:calc(100svh - 97px);padding:30px 0 24px;overflow:visible;isolation:auto}
+.hero--field::after{display:none}
+.field-layout{display:grid;gap:22px}
+.field-dateline{display:flex;justify-content:space-between;gap:24px;text-transform:uppercase;font-size:10px;font-weight:500;letter-spacing:.14em;color:#bac7df}
+.field-dateline>span:last-child{display:flex;align-items:center;gap:14px}.field-dateline i{width:5px;height:5px;background:#ffb400;display:block}
+.field-title-row{display:flex;align-items:center;justify-content:space-between;gap:32px}
+.hero--field h1{font-size:clamp(72px,8.6vw,124px);font-weight:400;letter-spacing:-.065em;line-height:.96;max-width:none;margin:0;animation:field-arrive 650ms cubic-bezier(.2,.8,.2,1) both;text-wrap:initial}
+.hero--field h1>span{display:block}.hero--field h1>span:last-child{color:#ffb400;margin-left:10.5vw}
+.field-mark{display:grid;grid-template-columns:repeat(3,1fr);width:150px;flex:none;align-self:end;margin-bottom:12px;border-top:1px solid #34425f;border-bottom:1px solid #34425f}
+.field-mark span{font-size:13px;text-align:center;padding:13px 0;color:#bac7df}.field-mark span+span{border-left:1px solid #34425f}
+.field-bottom{display:grid;grid-template-columns:minmax(0,3fr) minmax(240px,1fr);gap:40px;align-items:stretch}
+.field-photo{display:block;position:relative;overflow:hidden;height:clamp(240px,31svh,330px);background:#101b3d;outline-offset:5px}
+.field-photo img{height:100%;width:100%;object-fit:cover;object-position:50% 57%;transition:transform 650ms cubic-bezier(.2,.8,.2,1)}
+.field-photo-arrow{position:absolute;right:0;bottom:0;display:grid;place-items:center;width:50px;height:50px;background:#ffb400;color:#080f26}.field-photo svg,.field-actions svg{width:22px;height:22px;flex:none;transition:transform 160ms ease}
+.field-rail{display:flex;flex-direction:column;align-items:stretch}.field-rail p{font-size:15px;line-height:1.6;color:#e0e5ef;margin:0 0 24px;max-width:32ch}
+.field-actions{display:grid;gap:8px}.field-actions a{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:48px;text-decoration:none;font-size:12px;font-weight:600;transition:transform 160ms ease,background 160ms ease}
+.field-primary{background:#ffb400;color:#080f26;padding:13px 15px}.field-secondary{color:#e0e5ef;padding:10px 0;border-bottom:1px solid #34425f}
+.field-signature{margin-top:auto;padding-top:20px;color:#bac7df;font-size:8px;line-height:1.65;letter-spacing:.13em}
+.field-process{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0;padding:16px 0 0;border-top:1px solid #34425f;gap:24px}
+.field-process li{display:flex;gap:16px;font-size:11px;align-items:center;color:#bac7df}.field-process span{font-size:9px;color:#ffb400;font-variant-numeric:tabular-nums}
+.hero--field a:focus-visible{outline:3px solid #ffb400;outline-offset:5px}.hero--field .field-primary:focus-visible{outline-color:#fff}
+@keyframes field-arrive{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media(hover:hover) and (pointer:fine){.field-photo:hover img{transform:scale(1.025)}.field-photo:hover .field-photo-arrow svg,.field-actions a:hover svg{transform:translateX(3px)}.field-primary:hover{background:#ffca45;transform:translateY(-2px)}.field-secondary:hover{color:#ffb400}}
+.field-primary:active{transform:translateY(1px)}
+@media(min-width:1500px){.hero--field{display:flex;align-items:center}.field-layout{gap:28px}.field-photo{height:34svh}}
+@media(max-width:1100px){.hero--field h1{font-size:9.2vw}.field-bottom{gap:28px;grid-template-columns:minmax(0,2.4fr) minmax(220px,1fr)}.field-mark{width:108px}.field-rail p{font-size:14px}.field-actions a{font-size:11px}.field-signature{font-size:7px}}
+@media(max-width:900px){.hero--field{min-height:calc(100svh - 81px)}.field-dateline{font-size:9px;letter-spacing:.07em}.field-mark{display:none}.hero--field h1{font-size:11vw}.hero--field h1>span:last-child{margin-left:7vw}.field-bottom{grid-template-columns:minmax(0,1.8fr) minmax(210px,1fr);gap:24px}.field-photo{height:300px}.field-signature{display:none}.field-rail p{font-size:14px}.field-process{margin-top:4px}}
+@media(max-width:600px){.hero--field{padding:22px 0 24px;min-height:calc(100svh - 81px)}.field-layout{gap:22px}.field-dateline{font-size:8px;letter-spacing:.06em}.field-dateline>span:last-child{gap:8px}.field-dateline i{width:4px;height:4px}.field-dateline>span:first-child{max-width:120px}.hero--field h1{font-size:clamp(47px,12vw,72px);line-height:1.01;letter-spacing:-.06em}.hero--field h1>span:last-child{margin-left:5vw}.field-bottom{grid-template-columns:1fr;gap:22px}.field-photo{height:190px;object-position:center}.field-rail{display:grid;grid-template-columns:1fr;gap:16px}.field-rail p{font-size:14px;max-width:40ch;margin:0}.field-actions{grid-template-columns:1fr;gap:6px}.field-actions a{font-size:12px;min-height:44px}.field-primary{padding-inline:14px}.field-secondary{padding-block:6px}.field-process{gap:12px;padding-top:14px}.field-process li{font-size:9px;gap:8px;align-items:start}.field-process span{font-size:8px;line-height:1.9}.field-photo-arrow{width:42px;height:42px}}
+@media(max-width:360px){.hero--field h1{font-size:44px}.field-photo{height:165px}.field-dateline{font-size:7px}.field-layout{gap:18px}.field-process li{font-size:8px}}
+@media(prefers-reduced-motion:reduce){.hero--field h1{animation:none}.hero--field *{transition:none!important}}
