@@ -4,7 +4,7 @@
 /* Home header and first-screen treatment. Keep the supplied logo transparent. */
 .header .brand-logo{display:flex;align-items:center;flex:none;width:238px;transition:transform 160ms var(--ease)}
 .header .brand-logo img{display:block;width:100%;height:auto;object-fit:contain;filter:brightness(1.45)}
-.hero .hero-content h1{max-width:1050px;font-size:clamp(2.9rem,5.2vw,5.25rem)}
+.hero .hero-content h1{max-width:1050px;font-size:clamp(3rem,4.9vw,5rem)}
 .hero .hero-content>p{max-width:710px}
 @media(hover:hover) and (pointer:fine){.header .brand-logo:hover{transform:translateY(-2px)}}
 @media(max-width:600px){.header .brand-logo{width:178px}.hero .hero-content h1{font-size:clamp(2.65rem,10vw,3.4rem)}}

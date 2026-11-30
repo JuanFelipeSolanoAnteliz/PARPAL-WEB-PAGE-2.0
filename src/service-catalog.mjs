@@ -36,7 +36,6 @@ export const serviceCatalog = [
   {
     "id": "b0LvZCPOF",
     "areas": [
-      "oil-and-gas",
       "industrial"
     ],
     "image": "services/catalog/b0LvZCPOF.jpeg",
@@ -53,7 +52,6 @@ export const serviceCatalog = [
   {
     "id": "EqmCgnOga",
     "areas": [
-      "oil-and-gas",
       "industrial"
     ],
     "image": "services/catalog/EqmCgnOga.jpg",
