@@ -1,0 +1,574 @@
+{
+  "status": "open",
+  "round": 3,
+  "found": {
+    "fails": [
+      {
+        "check": "copy-fact",
+        "where": "h1#home-title \"Ingeniería y construcción industrial.\"",
+        "msg": "the first screen holds no number, price, date, place, platform or genre",
+        "fix": "put one hard fact from the brief on the first screen: a number, a price, a date, the place, the platforms it runs on or a game's genre; take it from the brief or remove the claim",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "copy-fact"
+        ],
+        "wheres": [
+          "h1#home-title \"Ingeniería y construcción industrial.\""
+        ]
+      },
+      {
+        "check": "copy-headings",
+        "where": "section#services > div.wrap > div.section-head > h2 \"Capacidades para tu proyecto.\"",
+        "msg": "\"Capacidades para tu proyecto.\" names no product, part, place or section (9 headings like it; at most one brand line per page) (and 8 more like it: \"Oil & Gas\", \"Design\", \"Proyectos en operación.\", \"Sergio Pardo\", ...)",
+        "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "copy-headings"
+        ],
+        "wheres": [
+          "section#services > div.wrap > div.section-head > h2 \"Capacidades para tu proyecto.\""
+        ]
+      },
+      {
+        "check": "heading-scale",
+        "where": "div.sector-grid > a.sector-card:nth-of-type(1) > div.sector-card-copy > h3 \"Oil & Gas\"",
+        "msg": "h3 headings in 2 sizes, 20px (\"Sergio Pardo\") to 30px (x1.50)",
+        "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "consistency",
+        "ids": [
+          "heading-scale"
+        ],
+        "wheres": [
+          "div.sector-grid > a.sector-card:nth-of-type(1) > div.sector-card-copy > h3 \"Oil & Gas\""
+        ]
+      },
+      {
+        "check": "section-height",
+        "where": "footer.footer \"PARPALENGINEERS & CONSTRUCTORSEmpresaSer\"",
+        "msg": "the section is 221px tall (0.2 screens), 679px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+        "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "section-height"
+        ],
+        "wheres": [
+          "footer.footer \"PARPALENGINEERS & CONSTRUCTORSEmpresaSer\""
+        ]
+      },
+      {
+        "check": "section-height",
+        "where": "main#main > section.hero.proposal-hero \"MIDLAND, TEXAS · EPCIngeniería y constru\"",
+        "msg": "the section starts at 96px, 96px below the screen grid (0 x 900px): sections start on whole screens (SR-2)",
+        "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "section-height"
+        ],
+        "wheres": [
+          "main#main > section.hero.proposal-hero \"MIDLAND, TEXAS · EPCIngeniería y constru\""
+        ]
+      },
+      {
+        "check": "one-section",
+        "where": "footer.footer \"PARPALENGINEERS & CONSTRUCTORSEmpresaSer\"",
+        "msg": "the screen at scroll 4721px (the top of section 7) shows 221px of section 7 and the content of 2 sections, over 24px each beside section 6: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+        "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "one-section"
+        ],
+        "wheres": [
+          "footer.footer \"PARPALENGINEERS & CONSTRUCTORSEmpresaSer\""
+        ]
+      },
+      {
+        "check": "one-section",
+        "where": "section#services \"Capacidades para tu proyecto.Tres áreas \"",
+        "msg": "the screen at scroll 96px (the top of section 1) shows 96px of section 2 beside section 1: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+        "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "consistency",
+        "ids": [
+          "one-section",
+          "neighbour"
+        ],
+        "wheres": [
+          "section#services \"Capacidades para tu proyecto.Tres áreas \"",
+          "#services section.section.proposal-sectors \"Capacidades para tu proyecto.Tre\""
+        ]
+      },
+      {
+        "check": "container-edges",
+        "where": "a.skip \"Saltar al contenido\"",
+        "msg": "a <a> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+        "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "container-edges"
+        ],
+        "wheres": [
+          "a.skip \"Saltar al contenido\""
+        ]
+      },
+      {
+        "check": "container-edges",
+        "where": "header.header \"MenúEmpresaServiciosProyectosEquipoTalen\"",
+        "msg": "a <header> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+        "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "container-edges"
+        ],
+        "wheres": [
+          "header.header \"MenúEmpresaServiciosProyectosEquipoTalen\""
+        ]
+      },
+      {
+        "check": "container-edges",
+        "where": "footer.footer \"PARPALENGINEERS & CONSTRUCTORSEmpresaSer\"",
+        "msg": "a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (and 1 more like it: \"MIDLAND, TEXAS · EPCInge\") (SR-6)",
+        "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "container-edges"
+        ],
+        "wheres": [
+          "footer.footer \"PARPALENGINEERS & CONSTRUCTORSEmpresaSer\""
+        ]
+      },
+      {
+        "check": "container-edges",
+        "where": "main#main > section.hero.proposal-hero > div.wrap.hero-stage > div.hero-copy \"MIDLAND, TEXAS · EPCIngeniería y constru\"",
+        "msg": "a box over half the container wide runs 80-771px, not on the container's lines at 80-1360px (SR-6)",
+        "fix": "run the picture or box from the container's left line to its right line, or put it in a row or a split",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "container-edges"
+        ],
+        "wheres": [
+          "main#main > section.hero.proposal-hero > div.wrap.hero-stage > div.hero-copy \"MIDLAND, TEXAS · EPCIngeniería y constru\""
+        ]
+      },
+      {
+        "check": "split-pair",
+        "where": "section#projects > div.wrap > div.feature-project \"ENERGY TRANSFER · 2026West PyoteStationM\"",
+        "msg": "the split's left column starts with a picture or a box, not text: text left, the visual right, on every split (SR-8)",
+        "fix": "put the text in the left column and the visual in the right, on every split",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "split-pair"
+        ],
+        "wheres": [
+          "section#projects > div.wrap > div.feature-project \"ENERGY TRANSFER · 2026West PyoteStationM\""
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#services p \"Tres áreas que conectan el diseñ\"",
+        "msg": "starts at x 1040; the lines are 80 and the column starts",
+        "fix": "start it on the .wrap left line",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-left"
+        ],
+        "wheres": [
+          "#services p \"Tres áreas que conectan el diseñ\""
+        ]
+      },
+      {
+        "check": "one-sided",
+        "where": "#projects section.section.proposal-projects \"Proyectos en operación.Ver todos\"",
+        "msg": "its visuals end at x 816.7, short of the right line 1360",
+        "fix": "let the row reach both .wrap edges",
+        "widths": [
+          1440
+        ],
+        "from": "layout",
+        "ids": [
+          "one-sided"
+        ],
+        "wheres": [
+          "#projects section.section.proposal-projects \"Proyectos en operación.Ver todos\""
+        ]
+      },
+      {
+        "check": "screen-short",
+        "where": "section.hero.proposal-hero section.hero.proposal-hero \"MIDLAND, TEXAS · EPCIngeniería y\"",
+        "msg": "804px tall; one screen under the nav is 900px",
+        "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "layout",
+        "ids": [
+          "screen-short"
+        ],
+        "wheres": [
+          "section.hero.proposal-hero section.hero.proposal-hero \"MIDLAND, TEXAS · EPCIngeniería y\""
+        ]
+      },
+      {
+        "check": "neighbour",
+        "where": "#contact section.section.proposal-contact \"TU PRÓXIMO PROYECTOHablemos del \"",
+        "msg": "framed, 21px of #team section.section.proposal-team \"El equipo de PARPAL.Únete al equ\" shows",
+        "fix": "keep the next section's heading and picture out of this screen",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "layout",
+        "ids": [
+          "neighbour"
+        ],
+        "wheres": [
+          "#contact section.section.proposal-contact \"TU PRÓXIMO PROYECTOHablemos del \""
+        ]
+      },
+      {
+        "check": "hero-fold",
+        "where": "section.hero.proposal-hero section.hero.proposal-hero \"MIDLAND, TEXAS · EPCIngeniería y\"",
+        "msg": "starts at y 96, not under the nav",
+        "fix": "the hero fills the first screen alone, its button inside it",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "layout",
+        "ids": [
+          "hero-fold"
+        ],
+        "wheres": [
+          "section.hero.proposal-hero section.hero.proposal-hero \"MIDLAND, TEXAS · EPCIngeniería y\""
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#team h2 \"El equipo de PARPAL.\"",
+        "msg": "starts at x 20; the lines are 0 and the column starts",
+        "fix": "start it on the .wrap left line",
+        "widths": [
+          390
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-left"
+        ],
+        "wheres": [
+          "#team h2 \"El equipo de PARPAL.\""
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#team h3 \"Sergio Pardo\"",
+        "msg": "starts at x 20; the lines are 0 and the column starts",
+        "fix": "start it on the .wrap left line",
+        "widths": [
+          390
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-left"
+        ],
+        "wheres": [
+          "#team h3 \"Sergio Pardo\""
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#team p \"Fundador y director ejecutivo\"",
+        "msg": "starts at x 20; the lines are 0 and the column starts",
+        "fix": "start it on the .wrap left line",
+        "widths": [
+          390
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-left"
+        ],
+        "wheres": [
+          "#team p \"Fundador y director ejecutivo\""
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#team h3 \"Alexis Marquez\"",
+        "msg": "starts at x 203; the lines are 0 and the column starts",
+        "fix": "start it on the .wrap left line",
+        "widths": [
+          390
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-left"
+        ],
+        "wheres": [
+          "#team h3 \"Alexis Marquez\""
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#team p \"Director de operaciones\"",
+        "msg": "starts at x 203; the lines are 0 and the column starts",
+        "fix": "start it on the .wrap left line",
+        "widths": [
+          390
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-left"
+        ],
+        "wheres": [
+          "#team p \"Director de operaciones\""
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#team h3 \"Laura García\"",
+        "msg": "starts at x 20; the lines are 0 and the column starts",
+        "fix": "start it on the .wrap left line",
+        "widths": [
+          390
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-left"
+        ],
+        "wheres": [
+          "#team h3 \"Laura García\""
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#team p \"Directora de Contabilidad y Recu\"",
+        "msg": "starts at x 20; the lines are 0 and the column starts",
+        "fix": "start it on the .wrap left line",
+        "widths": [
+          390
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-left"
+        ],
+        "wheres": [
+          "#team p \"Directora de Contabilidad y Recu\""
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#team h3 \"Jesse Bersoza\"",
+        "msg": "starts at x 203; the lines are 0 and the column starts",
+        "fix": "start it on the .wrap left line",
+        "widths": [
+          390
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-left"
+        ],
+        "wheres": [
+          "#team h3 \"Jesse Bersoza\""
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#team p \"Gerente de división\"",
+        "msg": "starts at x 203; the lines are 0 and the column starts",
+        "fix": "start it on the .wrap left line",
+        "widths": [
+          390
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-left"
+        ],
+        "wheres": [
+          "#team p \"Gerente de división\""
+        ]
+      }
+    ],
+    "warns": [
+      {
+        "check": "nav",
+        "where": "nav#navigation > div.language > a:nth-of-type(2) \"ES\"",
+        "msg": "the nav is lopsided: its last item ends 5px inside the content's edge (1360px), while its first starts on the other edge",
+        "fix": "start the nav's first item and end its last on the content's two edges",
+        "widths": [
+          1440
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "scroll-reveal",
+        "where": "section#projects > div.wrap > div.feature-project > figure.project-frame.mo-pd",
+        "msg": "starts an animation (1.6 s) the moment it is scrolled into view (an IntersectionObserver) on img (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
+        "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "no-visual",
+        "where": "section#company \"Ingeniería y campo, bajo un mismo techo.\"",
+        "msg": "pictures, effects and mocks cover 25% of this section; a feature section needs a visual (about 25% or more)",
+        "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+        "widths": [
+          1440
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "heading-scale",
+        "where": "section#company > div.wrap > h2 \"Ingeniería y campo, bajo un mismo techo.\"",
+        "msg": "h2 headings in 3 sizes, 52px (\"Capacidades para tu proy\") to 60px (x1.15)",
+        "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+        "widths": [
+          1440
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "section-gaps",
+        "where": "main#main > section.hero.proposal-hero / section#services",
+        "msg": "161px between these sections, -51% against the median 330px",
+        "fix": "use one gap between sections (all within 25% of each other)",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "section-gaps",
+        "where": "section#contact / footer.footer",
+        "msg": "245px between these sections, -28% against the median 338px of gaps at a change of ground",
+        "fix": "use one gap between sections (all within 25% of each other)",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "photo-set",
+        "where": "div.wrap > div.contact-layout > figure.contact-photo > img \"b4ltw-cover.jpg\"",
+        "msg": "10 photographs in more than one look: lightness from 0.24 to 0.68; saturation from 0.03 to 0.45; warm and cool photographs mixed (b* -16 to +6); the odd one out is b4ltw-cover.jpg",
+        "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "nav-labels",
+        "where": "nav#navigation > a:nth-of-type(6) \"Contacto\"",
+        "msg": "\"Contacto\" opens a section headed \"Hablemos del alcance.\"",
+        "fix": "name each nav link after the heading of the section it opens",
+        "widths": [
+          1440
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "link-styles",
+        "where": "div.feature-project > div.feature-project-copy > div.project-next > a \"B4LTW Capacity Expansion\"",
+        "msg": "text links in 3 looks: border 1px, bold (4, like \"Ver proyectos\"); no line, regular (1, like \"B4LTW Capacity Expan\"); underline, regular (2, like \"info@parpalco.com\")",
+        "fix": "give text links one look wherever they sit: one underline, one weight",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "empty-area",
+        "where": "section#contact \"Hablemos del alcance.\"",
+        "msg": "46% of the section is empty: 80px above its first content, 32px of empty rows between its content, 80px under its last (a), 20% beside content that covers under half the container, in its 748px of rows (WARN over 35%, FAIL over 50%)",
+        "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+        "widths": [
+          1440
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "share-meta",
+        "where": "head",
+        "msg": "the head lacks og:title, og:description, og:image, twitter:card, an icon: a shared link shows no picture or title of its own",
+        "fix": "copy the head block of starter.html: og tags, twitter:card, the icon and theme-color (references/system.md, Head)",
+        "widths": [
+          1440
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "hole",
+        "where": "section#company \"Ingeniería y campo, bajo un mismo techo.\"",
+        "msg": "an empty hole 176x232px inside the section (27% of the screen's height), with content above and below it",
+        "fix": "close the empty space: move the content together, or give the space the visual it lacks",
+        "widths": [
+          390
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "photo-weight",
+        "where": "div.wrap > div.company-layout > figure.company-photo > img \"field-optimized.jpg\"",
+        "msg": "6 photographs are 3x or more wider than drawn on the phone, with no srcset: field-optimized.jpg is 1600px (553 KB, lazy) for a 350px frame; on a phone it arrives late and its frame shows only its ground until then",
+        "fix": "give each photograph srcset and sizes (a 800px and a 1600px file), or a smaller file: the frame never shows empty",
+        "widths": [
+          390
+        ],
+        "from": "consistency"
+      }
+    ],
+    "crashed": [],
+    "seconds": {
+      "consistency": 105,
+      "layout": 15
+    }
+  }
+}

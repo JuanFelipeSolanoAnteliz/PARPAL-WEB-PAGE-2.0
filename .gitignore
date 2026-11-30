@@ -1,0 +1,3 @@
+# Local dependencies and browser-review artifacts.
+node_modules/
+.taste-skill/

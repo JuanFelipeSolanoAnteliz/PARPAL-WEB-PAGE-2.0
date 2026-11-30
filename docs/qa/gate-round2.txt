@@ -1,0 +1,113 @@
+gate: checking public/es/index.html (service); this takes a few minutes on a CPU Chrome
+gate: 36 FAIL open
+  FAIL copy-fact        h1#home-title "Ingeniería y construcción industrial."  [1440]
+       the first screen holds no number, price, date, place, platform or genre
+       fix: put one hard fact from the brief on the first screen: a number, a price, a date, the place, the platforms it runs on or a game's genre; take it from the brief or remove the claim
+  FAIL copy-headings    section#services > div.wrap > div.section-head > h2 "Capacidades para tu proyecto."  [1440]
+       "Capacidades para tu proyecto." names no product, part, place or section (9 headings like it; at most one brand line per page) (and 8 more like it: "Oil & Gas", "Design", "Proyectos en operación.", "Sergio Pardo", ...)
+       fix: name the thing in every heading: the product, a part, the place or a section noun
+  FAIL heading-scale    div.sector-grid > a.sector-card:nth-of-type(1) > div.sector-card-copy > h3 "Oil & Gas"  [1440, 390]
+       h3 headings in 2 sizes, 20px ("Sergio Pardo") to 30px (x1.50)
+       fix: size headings by level: the h1 largest, one size per level, each level below the one above
+  FAIL section-height   footer.footer "PARPALENGINEERS & CONSTRUCTORSEmpresaSer"  [1440]
+       the section is 221px tall (0.2 screens), 679px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)
+       fix: set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit
+  FAIL section-height   main#main > section.hero.proposal-hero "MIDLAND, TEXAS · EPCIngeniería y constru"  [1440]
+       the section starts at 96px, 96px below the screen grid (0 x 900px): sections start on whole screens (SR-2)
+       fix: make every section above it exactly one or two screens tall, so this one starts on a whole screen
+  FAIL one-section      footer.footer "PARPALENGINEERS & CONSTRUCTORSEmpresaSer"  [1440]
+       the screen at scroll 4721px (the top of section 7) shows 221px of section 7 and the content of 2 sections, over 24px each beside section 6: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+  FAIL one-section (neighbour) section#services "Capacidades para tu proyecto.Tres áreas "  [1440, 390]
+       the screen at scroll 96px (the top of section 1) shows 96px of section 2 beside section 1: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)
+       fix: make each section exactly one screen or two, so a screen shows one section and no neighbour peeks
+  FAIL container-edges  a.skip "Saltar al contenido"  [1440]
+       a <a> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)
+       fix: build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing
+  FAIL container-edges  header.header "MenúEmpresaServiciosProyectosEquipoTalen"  [1440]
+       a <header> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)
+       fix: build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing
+  FAIL container-edges  footer.footer "PARPALENGINEERS & CONSTRUCTORSEmpresaSer"  [1440]
+       a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (and 1 more like it: "MIDLAND, TEXAS · EPCInge") (SR-6)
+       fix: build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing
+  FAIL container-edges  main#main > section.hero.proposal-hero > div.wrap.hero-stage > div.hero-copy "MIDLAND, TEX  [1440]
+       a box over half the container wide runs 80-771px, not on the container's lines at 80-1360px (SR-6)
+       fix: run the picture or box from the container's left line to its right line, or put it in a row or a split
+  FAIL split-pair       section#projects > div.wrap > div.feature-project "ENERGY TRANSFER · 2026West PyoteStation  [1440]
+       the split's left column starts with a picture or a box, not text: text left, the visual right, on every split (SR-8)
+       fix: put the text in the left column and the visual in the right, on every split
+  FAIL split-pair       section#contact > div.wrap > div.contact-layout "TU PRÓXIMO PROYECTOHablemos del alcance."  [1440]
+       the split's columns are off the page's one pair of lines: its right column starts at x 752, the first split's at 843; its right column starts at x 752, on none of the split lines 623 (k=5), 732 (k=6), 841 (k=7) (SR-8)
+       fix: start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it
+  FAIL split-pair       section#company > div.wrap > div.company-layout "Coordinamos ingeniería, preparación y co"  [1440]
+       the split's columns are off the page's one pair of lines: its left column ends at 779px, not 24px before the right one (817px) or a column before it (708px) (SR-8)
+       fix: start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it
+  FAIL edge-left        #services p "Tres áreas que conectan el diseñ"  [1440, 390]
+       starts at x 1040; the lines are 80 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #services h3 "Design"  [1440]
+       starts at x 952; the lines are 80 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #services p "Ingeniería que conecta el concep"  [1440]
+       starts at x 952; the lines are 80 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-right       #projects figure.project-frame.mo-pd  [1440]
+       ends at x 778.5; the right line is 1360
+       fix: end it on the .wrap right line
+  FAIL edge-left        #projects p.eyebrow "ENERGY TRANSFER · 2026"  [1440]
+       starts at x 842.5; the lines are 80 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #projects h3 "West PyoteStation"  [1440]
+       starts at x 842.5; the lines are 80 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #projects p "Modernización llave en mano con "  [1440]
+       starts at x 842.5; the lines are 80 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #company figure.company-photo  [1440]
+       starts at x 842.5; the lines are 80 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #team h3 "Laura García"  [1440, 390]
+       starts at x 734; the lines are 80 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #team p "Directora de Contabilidad y Recu"  [1440, 390]
+       starts at x 734; the lines are 80 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #team h3 "Jesse Bersoza"  [1440, 390]
+       starts at x 1061; the lines are 80 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #team p "Gerente de división"  [1440, 390]
+       starts at x 1061; the lines are 80 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #contact figure.contact-photo  [1440]
+       starts at x 752; the lines are 80 and the column starts
+       fix: start it on the .wrap left line
+  FAIL one-sided        #projects section.section.proposal-projects "Proyectos en operación.Ver todos"  [1440]
+       its visuals end at x 778.5, short of the right line 1360
+       fix: let the row reach both .wrap edges
+  FAIL screen-short     section.hero.proposal-hero section.hero.proposal-hero "MIDLAND, TEXAS · EPCIngeniería y"  [1440, 390]
+       804px tall; one screen under the nav is 900px
+       fix: make the section one full screen (--h: 1, layout-v4.md section 2)
+  FAIL neighbour        #contact section.section.proposal-contact "TU PRÓXIMO PROYECTOHablemos del "  [1440, 390]
+       framed, 21px of #team section.section.proposal-team "El equipo de PARPAL.Únete al equ" shows
+       fix: keep the next section's heading and picture out of this screen
+  FAIL hero-fold        section.hero.proposal-hero section.hero.proposal-hero "MIDLAND, TEXAS · EPCIngeniería y"  [1440, 390]
+       starts at y 96, not under the nav
+       fix: the hero fills the first screen alone, its button inside it
+  FAIL edge-left        #team h2 "El equipo de PARPAL."  [390]
+       starts at x 20; the lines are 0 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #team h3 "Sergio Pardo"  [390]
+       starts at x 20; the lines are 0 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #team p "Fundador y director ejecutivo"  [390]
+       starts at x 20; the lines are 0 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #team h3 "Alexis Marquez"  [390]
+       starts at x 203; the lines are 0 and the column starts
+       fix: start it on the .wrap left line
+  FAIL edge-left        #team p "Director de operaciones"  [390]
+       starts at x 203; the lines are 0 and the column starts
+       fix: start it on the .wrap left line
+  12 WARN (not blocking), first: nav nav#navigation > div.language > a:nth-of; scroll-reveal section#projects > div.wrap > div.featur; no-visual section#company "Ingeniería y campo, baj; heading-scale section#company > div.wrap > h2 "Ingenie; section-gaps main#main > section.hero.proposal-hero /
+A FAIL you judge false: add {"check": "<id>", "target": "<its where, enough to name that one finding>", "reason": "<why, 12+ characters>"} to .taste-skill/waivers.json (one finding each, 5 at most, never for kit-edited or checker-gaming); it goes in your report. Never edit the kit's files or hide the page from the checker.
+GATE: FAIL 36 (round 2 of 3)

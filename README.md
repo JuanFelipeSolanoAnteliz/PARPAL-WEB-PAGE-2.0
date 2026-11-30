@@ -1,3 +1,23 @@
+# Propuesta corporativa de PARPAL
+
+Rama: codex/propuesta-corporativa. Versión base: master en ad6655e.
+
+Previsualizar con Node.js (sin instalar dependencias):
+
+    node scripts/build.mjs
+    node scripts/check.mjs
+    node scripts/serve.mjs 4184
+
+Abrir /es/index.html o /en/index.html. Consulta docs/propuesta.md para conocer el diseño y sus diferencias. La publicación se decide por separado.
+
+Captura de escritorio:
+
+![Propuesta corporativa](docs/qa/desktop.png)
+
+Captura móvil: [ver imagen](docs/qa/mobile.png).
+
+---
+
 # PARPAL — static frontend
 
 Landing, Services, Projects and Careers in English and Spanish. HTML, CSS and vanilla JavaScript. No frontend framework, runtime dependency, authentication, API or application backend.

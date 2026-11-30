@@ -1,3 +1,11 @@
+# Dirección de esta propuesta: corporativa
+
+Esta rama sustituye la apariencia oscura documentada debajo. El sistema actual se encuentra en public/assets/css/proposal.css y docs/propuesta.md. Fondo claro, tipografía Manrope, azul institucional, portada con bloque de texto y capacidades en tres columnas. Las páginas secundarias comparten los mismos tokens y controles.
+
+La documentación siguiente conserva la referencia de master para comparar las decisiones.
+
+---
+
 ---
 name: PARPAL
 description: A dark bilingual engineering and construction website grounded in field photography.
