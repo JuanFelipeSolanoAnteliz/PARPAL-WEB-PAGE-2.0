@@ -266,7 +266,7 @@ html:has(.services-page) { scroll-behavior: auto; }
 .home-area-panel h3{font-size:32px;font-weight:500;margin:0 0 14px;letter-spacing:-.035em}
 .home-area-panel p{font-size:16px;line-height:1.6;margin:0 0 12px;max-width:40ch}
 .home-area-panel .text-link{display:inline-flex;min-height:44px;align-items:center;padding-block:10px}
-.home-areas.is-ready .home-areas-stage{position:relative;height:clamp(430px,57svh,610px);overflow:hidden;touch-action:pan-x}
+.home-areas.is-ready .home-areas-stage{position:relative;height:clamp(430px,57svh,610px);overflow:hidden;touch-action:pan-y}
 .home-areas.is-ready .home-areas-slides{position:relative;height:100%;overflow:visible;isolation:isolate}
 .home-areas.is-ready .home-areas-slides::-webkit-scrollbar{display:none}
 .home-areas.is-ready .home-area-slide{position:absolute;inset:0;height:100%;margin:0;overflow:hidden;visibility:hidden;z-index:0}
@@ -288,6 +288,14 @@ html:has(.services-page) { scroll-behavior: auto; }
 @media(max-width:600px){.home-areas{padding-block:48px}.home-areas-heading h2{font-size:36px}}
 
 @media(max-width:600px){.home-areas-overlay{left:12px;bottom:12px;width:calc(100% - 24px)}}
+/* Carousel controls: previous, next and pause sit with the heading, above the stage. */
+.home-areas-top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.home-areas-controls{display:flex;gap:8px}
+.home-areas-control{display:grid;place-items:center;width:48px;height:48px;padding:0;background:transparent;color:var(--text);border:1px solid var(--line);cursor:pointer;transition:color 160ms ease,border-color 160ms ease,transform 160ms var(--ease)}
+.home-areas-control svg{width:20px;height:20px}
+.home-areas-control:active{transform:scale(.96)}
+@media(hover:hover) and (pointer:fine){.home-areas-control:hover{color:var(--yellow);border-color:var(--yellow)}}
+@media(prefers-reduced-motion:reduce){.home-areas-control{transition:none}}
 
 /* All page and section titles share the hero's Manrope Medium treatment. */
 body :is(h1,h2,h3,h4,h5,h6,[role="heading"]),
